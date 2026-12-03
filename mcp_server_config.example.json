@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "notion-agentic-rag": {
+      "command": "/Users/roshangopinath/Documents/ChatGPT/AI project/.venv/bin/python",
+      "args": [
+        "/Users/roshangopinath/Documents/ChatGPT/AI project/notion_mcp_server.py"
+      ]
+    }
+  }
+}

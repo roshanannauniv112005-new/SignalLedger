@@ -1,0 +1,445 @@
+{
+  "generated_at": "2026-10-18T17:13:33.651374+00:00",
+  "case_count": 22,
+  "passed_count": 20,
+  "failed_count": 2,
+  "retrieval_hits": 22,
+  "retrieval_hit_rate": 1.0,
+  "reasoning_correct": 20,
+  "reasoning_accuracy": 0.9090909090909091,
+  "results": [
+    {
+      "id": "all-risks",
+      "query": "What are the main risks in the Acme Project Plan?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Scope changes, Third-party API, Data quality, team capacity",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The main risks in the Acme Project Plan are:\n\n1. **Scope changes may delay launch**: New requirements added after development begins could push the planned launch date. Likelihood: Medium, Impact: High, Details: New requirements added after development begins could push the planned launch date. Mitigation: Confirm the launch requirements with stakeholders and review scope changes before adding them. Owner: Project lead.\n2. **Third-party API integration may take longer than expected**: API limitations, outages, or changes could block key features. Likelihood: Medium, Impact: High, Details: API limitations, outages, or changes could block key features. Mitigation: Test the integration early, track API changes, and prepare a fallback for critical workflows. Owner: Engineering lead.\n3. **Data quality issues may reduce reporting accuracy**: Missing, duplicated, or inconsistent records could make project reports unreliable. Likelihood: Medium, Impact: Medium, Details: Missing, duplicated, or inconsistent records could make project reports unreliable. Mitigation: Validate incoming data and review a sample of records before launch. Owner: Data lead.\n4. **Limited team capacity may affect the schedule**: Competing priorities or unexpected absences could delay assigned work. Likelihood: Medium, Impact: Medium, Details: Competing priorities or unexpected absences could delay assigned work. Mitigation: Review workload weekly and identify a backup owner for critical tasks. Owner: Project lead.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "scope-delay",
+      "query": "How could scope changes affect the launch?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Scope changes may delay launch, planned launch date",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "Scope changes can affect the launch by potentially delaying it. For example, new requirements added after development begins could push the planned launch date. Another risk is that third-party API integration may take longer than expected, which could block key features. Data quality issues could make project reports unreliable, and limited team capacity could delay assigned work. These scope changes can impact the project timeline and quality, leading to potential delays in the launch.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "scope-likelihood-impact",
+      "query": "What likelihood and impact are listed for the scope change risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Likelihood: Medium, Impact: High",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The likelihood and impact of the scope change risk are listed as follows:\n\n- **Likelihood**: Medium\n- **Impact**: High\n\nThe risk is associated with the following details:\n\n- New requirements added after development begins could push the planned launch date.\n- Third-party API integration may take longer than expected, potentially blocking key features.\n- Data quality issues may reduce reporting accuracy, making project reports unreliable.\n- Limited team capacity may affect the schedule, delaying assigned work.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n- [KAN-1: Task 1 — RAG sync test](https://roshanannauniv112005.atlassian.net/browse/KAN-1)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "scope-mitigation",
+      "query": "How should the project team mitigate scope changes?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Confirm the launch requirements, review scope changes",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "To mitigate scope changes in the project, the project team should:\n\n1. Confirm the launch requirements with stakeholders and review scope changes before adding them.\n2. Test the third-party API integration early, track API changes, and prepare a fallback for critical workflows.\n3. Validate incoming data and review a sample of records before the project launch.\n4. Review workload weekly and identify a backup owner for critical tasks.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n- [KAN-1: Task 1 — RAG sync test](https://roshanannauniv112005.atlassian.net/browse/KAN-1)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        },
+        {
+          "id": "jira:KAN-1",
+          "title": "KAN-1: Task 1 — RAG sync test",
+          "url": "https://roshanannauniv112005.atlassian.net/browse/KAN-1"
+        }
+      ]
+    },
+    {
+      "id": "scope-owner",
+      "query": "Who owns the scope change risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Owner: Project lead",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The scope change risk is owned by the Project lead.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "api-risk",
+      "query": "What is the risk related to the third-party API integration?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Third-party API integration may take longer, API limitations",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The risk related to the third-party API integration is that it may take longer than expected, potentially blocking key features. [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "api-causes",
+      "query": "What could prevent the API integration from working as planned?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: limitations, outages, or changes, block key features",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The potential risks that could prevent the API integration from working as planned are:\n\n1. Third-party API limitations, outages, or changes could block key features.\n2. Data quality issues may reduce reporting accuracy, leading to unreliable project reports.\n3. Limited team capacity may affect the schedule, delaying assigned work.\n\nThese risks are supported by the Acme Project Plan, which mentions them as potential risks that could affect the project as a whole. The likelihood and impact of these risks are all Medium.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "api-mitigation",
+      "query": "What mitigation is listed for the API integration risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Test the integration early, prepare a fallback",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The mitigation listed for the API integration risk is to test the integration early, track API changes, and prepare a fallback for critical workflows. [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "api-owner",
+      "query": "Who owns the third-party API integration risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Owner: Engineering lead",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The third-party API integration risk is owned by the Engineering lead.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "data-quality-risk",
+      "query": "How could data quality affect this project?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Data quality issues may reduce reporting accuracy, project reports unreliable",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "Data quality issues may reduce reporting accuracy, making project reports unreliable. [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "data-quality-details",
+      "query": "What data problems are mentioned in the risk register?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Missing, duplicated, or inconsistent records",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The risk register mentions the following data problems:\n\n1. Data quality issues may reduce reporting accuracy [source title](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000).\n   - Likelihood: Medium\n   - Impact: Medium\n   - Details: Missing, duplicated, or inconsistent records could make project reports unreliable.\n   - Mitigation: Validate incoming data and review a sample of records before launch.\n   - Owner: Data lead\n   - Status: Open\n\n2. Limited team capacity may affect the schedule [source title](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000).\n   - Likelihood: Medium\n   - Impact: Medium\n   - Details: Competing priorities or unexpected absences could delay assigned work.\n   - Mitigation: Review workload weekly and identify a backup owner for critical tasks.\n   - Owner: Project lead\n   - Status: Monitor\n\n3. Third-party API integration may take longer than expected [source title](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000).\n   - Likelihood: Medium\n   - Impact: High\n   - Details: API limitations, outages, or changes could block key features.\n   - Mitigation: Test the integration early, track API changes, and prepare a fallback for critical workflows.\n   - Owner: Engineering lead\n   - Status: Open\n\n4. Scope changes may delay launch [source title](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000).\n   - Likelihood: Medium\n   - Impact: High\n   - Details: New requirements added after development begins could push the planned launch date.\n   - Mitigation: Confirm the launch requirements with stakeholders and review scope changes before adding them.\n   - Owner: Project lead\n   - Status: Monitor\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "data-quality-mitigation",
+      "query": "How can the team reduce the data quality risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Validate incoming data, sample of records",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The team can reduce the data quality risk by validating incoming data and reviewing a sample of records before the project launches. This ensures that the data is accurate and reliable, which is crucial for the project's reporting accuracy. [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "data-quality-owner",
+      "query": "Who owns the data quality risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Owner: Data lead",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The data quality risk is owned by the Data lead.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "capacity-risk",
+      "query": "What team capacity concern is listed?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Limited team capacity may affect the schedule, unexpected absences",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The team capacity concern listed is that limited team capacity may affect the schedule.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "capacity-likelihood-impact",
+      "query": "What likelihood and impact are listed for the team capacity risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Likelihood: Medium, Impact: Medium",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The likelihood and impact of the team capacity risk are both listed as Medium.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "capacity-mitigation",
+      "query": "What mitigation is listed for limited team capacity?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Review workload weekly, backup owner",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The mitigation listed for limited team capacity is to review workload weekly and identify a backup owner for critical tasks. [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "capacity-owner",
+      "query": "Who owns the team capacity risk?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Owner: Project lead",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The team capacity risk is owned by the Project lead.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "high-impact-risks",
+      "query": "Which risks have high impact?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Impact: High, Scope changes, Third-party API",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The risks with high impact are:\n\n- Scope changes may delay launch (Impact: High)\n- Third-party API integration may take longer than expected (Impact: High)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "medium-impact-risks",
+      "query": "Which risks have medium impact?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Impact: Medium, Data quality, team capacity",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The risks with medium impact are:\n\n- Data quality issues may reduce reporting accuracy (Impact: Medium)\n- Limited team capacity may affect the schedule (Impact: Medium)\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "risk-statuses",
+      "query": "What statuses are assigned to the risks?",
+      "passed": true,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: Status: Monitor, Status: Open",
+      "reasoning_correct": true,
+      "reasoning_supported": true,
+      "reasoning_note": "all required answer points found and grounded in retrieved evidence",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The statuses assigned to the risks in the Acme Project Plan are **\"Monitor\"**, **\"Open\"**, **\"Open\"**, and **\"Monitor\"**.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        }
+      ]
+    },
+    {
+      "id": "jira-task1-status",
+      "query": "What is the status of Task 1 in Jira?",
+      "passed": false,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence terms: KAN-1, Task 1",
+      "reasoning_correct": false,
+      "reasoning_supported": true,
+      "reasoning_note": "answer missing required points: To Do",
+      "reasoning_scoring": "reference_terms",
+      "answer": "The status of Task 1 in Jira is Open.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n- [KAN-1: Task 1 — RAG sync test](https://roshanannauniv112005.atlassian.net/browse/KAN-1)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        },
+        {
+          "id": "jira:KAN-1",
+          "title": "KAN-1: Task 1 — RAG sync test",
+          "url": "https://roshanannauniv112005.atlassian.net/browse/KAN-1"
+        }
+      ]
+    },
+    {
+      "id": "mixed-jira-notion-attribution",
+      "query": "What is the status of Task 1 in Jira, and what risks are listed in the Acme Project Plan?",
+      "passed": false,
+      "retrieval_hit": true,
+      "retrieval_note": "matched evidence groups: KAN-1 / Task 1; Scope changes may delay launch / Scope changes",
+      "reasoning_correct": false,
+      "reasoning_supported": true,
+      "reasoning_note": "answer missing required points: Task 1 in Jira is To Do / status of Task 1 in Jira is To Do / Jira status is To Do / To Do in Jira",
+      "reasoning_scoring": "reference_terms",
+      "answer": "### Status of Task 1 in Jira:\n- **Status:** Open\n\n### Risks in the Acme Project Plan:\n1. **Third-party API integration may take longer than expected** [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n   - **Likelihood:** Medium\n   - **Impact:** High\n   - **Details:** API limitations, outages, or changes could block key features.\n   - **Mitigation:** Test the integration early, track API changes, and prepare a fallback for critical workflows.\n   - **Owner:** Engineering lead\n   - **Status:** Open\n\n2. **Data quality issues may reduce reporting accuracy** [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n   - **Likelihood:** Medium\n   - **Impact:** Medium\n   - **Details:** Missing, duplicated, or inconsistent records could make project reports unreliable.\n   - **Mitigation:** Validate incoming data and review a sample of records before launch.\n   - **Owner:** Data lead\n   - **Status:** Open\n\n3. **Limited team capacity may affect the schedule** [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n   - **Likelihood:** Medium\n   - **Impact:** Medium\n   - **Details:** Competing priorities or unexpected absences could delay assigned work.\n   - **Mitigation:** Review workload weekly and identify a backup owner for critical tasks.\n   - **Owner:** Project lead\n   - **Status:** Monitor\n\n4. **Scope changes may delay launch** [source: Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n   - **Likelihood:** Medium\n   - **Impact:** High\n   - **Details:** New requirements added after development begins could push the planned launch date.\n   - **Mitigation:** Confirm the launch requirements with stakeholders and review scope changes before adding them.\n   - **Owner:** Project lead\n   - **Status:** Monitor\n\n### Known Evidence Gap:\n- The source passages do not provide the status of Task 1 in Jira or the risks listed in the Acme Project Plan.\n\nSources:\n- [Acme Project Plan](https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000)\n- [KAN-1: Task 1 — RAG sync test](https://roshanannauniv112005.atlassian.net/browse/KAN-1)",
+      "retrieved_sources": [
+        {
+          "id": "750dd7c8-15c9-549c-b6f9-f6bfdced841d",
+          "title": "Acme Project Plan",
+          "url": "https://app.notion.com/p/Acme-Project-Plan-3fca5f725e1980978734db743acde000"
+        },
+        {
+          "id": "jira:KAN-1",
+          "title": "KAN-1: Task 1 — RAG sync test",
+          "url": "https://roshanannauniv112005.atlassian.net/browse/KAN-1"
+        }
+      ]
+    }
+  ]
+}

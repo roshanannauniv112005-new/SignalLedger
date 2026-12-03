@@ -1,0 +1,8 @@
+langgraph
+langchain-core
+langchain-ollama
+langsmith
+mcp>=1.28,<2
+pydantic
+qdrant-client
+python-dotenv

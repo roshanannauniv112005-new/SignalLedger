@@ -1,0 +1,453 @@
+[
+  {
+    "id": "all-risks",
+    "query": "What are the main risks in the Acme Project Plan?",
+    "expected_evidence_terms": [
+      "Scope changes",
+      "Third-party API",
+      "Data quality",
+      "team capacity"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Scope changes may delay launch",
+        "scope changes"
+      ],
+      [
+        "Third-party API integration",
+        "third-party API"
+      ],
+      [
+        "Data quality issues",
+        "data quality"
+      ],
+      [
+        "Limited team capacity",
+        "team capacity"
+      ]
+    ]
+  },
+  {
+    "id": "scope-delay",
+    "query": "How could scope changes affect the launch?",
+    "expected_evidence_terms": [
+      "Scope changes may delay launch",
+      "planned launch date"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "delay the launch",
+        "delay launch",
+        "delaying it",
+        "push the planned launch date"
+      ],
+      [
+        "new requirements",
+        "requirements added"
+      ]
+    ]
+  },
+  {
+    "id": "scope-likelihood-impact",
+    "query": "What likelihood and impact are listed for the scope change risk?",
+    "expected_evidence_terms": [
+      "Likelihood: Medium",
+      "Impact: High"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Likelihood: Medium",
+        "likelihood is Medium",
+        "likelihood of scope changes delaying the launch is Medium"
+      ],
+      [
+        "Impact: High",
+        "high impact"
+      ]
+    ]
+  },
+  {
+    "id": "scope-mitigation",
+    "query": "How should the project team mitigate scope changes?",
+    "expected_evidence_terms": [
+      "Confirm the launch requirements",
+      "review scope changes"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Confirm the launch requirements",
+        "confirm launch requirements"
+      ],
+      [
+        "review scope changes",
+        "review scope change"
+      ]
+    ]
+  },
+  {
+    "id": "scope-owner",
+    "query": "Who owns the scope change risk?",
+    "expected_evidence_terms": [
+      "Owner: Project lead"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Project lead"
+      ],
+      [
+        "scope change",
+        "scope changes"
+      ]
+    ]
+  },
+  {
+    "id": "api-risk",
+    "query": "What is the risk related to the third-party API integration?",
+    "expected_evidence_terms": [
+      "Third-party API integration may take longer",
+      "API limitations"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "take longer than expected",
+        "takes longer than expected"
+      ],
+      [
+        "block key features",
+        "block features",
+        "blocking key features"
+      ]
+    ]
+  },
+  {
+    "id": "api-causes",
+    "query": "What could prevent the API integration from working as planned?",
+    "expected_evidence_terms": [
+      "limitations, outages, or changes",
+      "block key features"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "API limitations",
+        "limitations"
+      ],
+      [
+        "outages",
+        "changes"
+      ]
+    ]
+  },
+  {
+    "id": "api-mitigation",
+    "query": "What mitigation is listed for the API integration risk?",
+    "expected_evidence_terms": [
+      "Test the integration early",
+      "prepare a fallback"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Test the integration early",
+        "test integration early"
+      ],
+      [
+        "fallback",
+        "prepare a fallback"
+      ]
+    ]
+  },
+  {
+    "id": "api-owner",
+    "query": "Who owns the third-party API integration risk?",
+    "expected_evidence_terms": [
+      "Owner: Engineering lead"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Engineering lead"
+      ],
+      [
+        "API integration",
+        "third-party API"
+      ]
+    ]
+  },
+  {
+    "id": "data-quality-risk",
+    "query": "How could data quality affect this project?",
+    "expected_evidence_terms": [
+      "Data quality issues may reduce reporting accuracy",
+      "project reports unreliable"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "reporting accuracy",
+        "report accuracy"
+      ],
+      [
+        "unreliable",
+        "unreliable reports"
+      ]
+    ]
+  },
+  {
+    "id": "data-quality-details",
+    "query": "What data problems are mentioned in the risk register?",
+    "expected_evidence_terms": [
+      "Missing, duplicated, or inconsistent records"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "missing",
+        "duplicated"
+      ],
+      [
+        "inconsistent records",
+        "inconsistent data"
+      ]
+    ]
+  },
+  {
+    "id": "data-quality-mitigation",
+    "query": "How can the team reduce the data quality risk?",
+    "expected_evidence_terms": [
+      "Validate incoming data",
+      "sample of records"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Validate incoming data",
+        "validate data",
+        "validating incoming data"
+      ],
+      [
+        "sample of records",
+        "records before launch"
+      ]
+    ]
+  },
+  {
+    "id": "data-quality-owner",
+    "query": "Who owns the data quality risk?",
+    "expected_evidence_terms": [
+      "Owner: Data lead"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Data lead"
+      ],
+      [
+        "data quality"
+      ]
+    ]
+  },
+  {
+    "id": "capacity-risk",
+    "query": "What team capacity concern is listed?",
+    "expected_evidence_terms": [
+      "Limited team capacity may affect the schedule",
+      "unexpected absences"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "team capacity",
+        "limited capacity"
+      ]
+    ]
+  },
+  {
+    "id": "capacity-likelihood-impact",
+    "query": "What likelihood and impact are listed for the team capacity risk?",
+    "expected_evidence_terms": [
+      "Likelihood: Medium",
+      "Impact: Medium"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+      "Likelihood: Medium",
+      "likelihood is Medium",
+      "likelihood of the team capacity risk is Medium",
+      "likelihood and impact of the team capacity risk are Medium",
+      "likelihood and impact of the team capacity risk are both listed as Medium"
+      ],
+      [
+      "Impact: Medium",
+      "medium impact",
+      "impact is Medium",
+      "likelihood and impact of the team capacity risk are Medium",
+      "likelihood and impact of the team capacity risk are both listed as Medium"
+      ]
+    ]
+  },
+  {
+    "id": "capacity-mitigation",
+    "query": "What mitigation is listed for limited team capacity?",
+    "expected_evidence_terms": [
+      "Review workload weekly",
+      "backup owner"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Review workload weekly",
+        "review workload"
+      ],
+      [
+        "backup owner",
+        "back-up owner"
+      ]
+    ]
+  },
+  {
+    "id": "capacity-owner",
+    "query": "Who owns the team capacity risk?",
+    "expected_evidence_terms": [
+      "Owner: Project lead"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Project lead"
+      ],
+      [
+        "team capacity",
+        "capacity risk"
+      ]
+    ]
+  },
+  {
+    "id": "high-impact-risks",
+    "query": "Which risks have high impact?",
+    "expected_evidence_terms": [
+      "Impact: High",
+      "Scope changes",
+      "Third-party API"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "scope changes",
+        "scope change"
+      ],
+      [
+        "third-party API",
+        "API integration"
+      ]
+    ]
+  },
+  {
+    "id": "medium-impact-risks",
+    "query": "Which risks have medium impact?",
+    "expected_evidence_terms": [
+      "Impact: Medium",
+      "Data quality",
+      "team capacity"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "data quality",
+        "data quality issues"
+      ],
+      [
+        "team capacity",
+        "limited team capacity"
+      ]
+    ]
+  },
+  {
+    "id": "risk-statuses",
+    "query": "What statuses are assigned to the risks?",
+    "expected_evidence_terms": [
+      "Status: Monitor",
+      "Status: Open"
+    ],
+    "max_rounds": 1,
+    "expected_answer_terms": [
+      [
+        "Monitor"
+      ],
+      [
+        "Open"
+      ]
+    ]
+  },
+  {
+    "id": "jira-task1-status",
+    "query": "What is the status of Task 1 in Jira?",
+    "expected_evidence_terms": [
+      "KAN-1",
+      "Task 1"
+    ],
+    "expected_answer_terms": [
+      [
+        "To Do"
+      ],
+      [
+        "Task 1",
+        "KAN-1"
+      ]
+    ],
+    "expected_citation_terms": [
+      "KAN-1"
+    ],
+    "max_rounds": 1
+  },
+  {
+    "id": "mixed-jira-notion-attribution",
+    "query": "What is the status of Task 1 in Jira, and what risks are listed in the Acme Project Plan?",
+    "expected_evidence_groups": [
+      [
+        "KAN-1",
+        "Task 1"
+      ],
+      [
+        "Scope changes may delay launch",
+        "Scope changes"
+      ]
+    ],
+    "expected_answer_terms": [
+      [
+        "Task 1 in Jira is To Do",
+        "status of Task 1 in Jira is To Do",
+        "Jira status is To Do",
+        "To Do in Jira"
+      ],
+      [
+        "Scope changes may delay launch",
+        "scope changes"
+      ],
+      [
+        "Third-party API integration",
+        "third-party API"
+      ],
+      [
+        "Data quality issues",
+        "data quality"
+      ],
+      [
+        "Limited team capacity",
+        "team capacity"
+      ]
+    ],
+    "expected_citation_terms": [
+      "KAN-1",
+      "Acme Project Plan"
+    ],
+    "max_rounds": 1
+  }
+]
